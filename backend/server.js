@@ -31,6 +31,7 @@ async function startServer() {
         // Serve frontend in production
         if (process.env.NODE_ENV === 'production') {
             const frontendPath = path.join(__dirname, '..', 'frontend', 'dist');
+            console.log('Serving frontend from:', frontendPath);
             app.use(express.static(frontendPath));
 
             // Handle client-side routing
